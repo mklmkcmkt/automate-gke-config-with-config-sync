@@ -1,0 +1,9 @@
+# Ignore Google Cloud and Terraform secrets
+*.json
+*.key
+*.pem
+.DS_Store
+*.tfstate
+*.tfstate.backup
+.terraform/
+creds.txt
